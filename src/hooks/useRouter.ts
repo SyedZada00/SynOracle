@@ -7,6 +7,7 @@ export type AppRoute =
   | '/solutions'
   | '/features'
   | '/pricing'
+  | '/download'
   | '/faq'
   | '/contact';
 
@@ -16,6 +17,7 @@ const VALID_ROUTES: AppRoute[] = [
   '/solutions',
   '/features',
   '/pricing',
+  '/download',
   '/faq',
   '/contact',
 ];

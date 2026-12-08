@@ -34,6 +34,9 @@ const FaqPage = lazy(() =>
 const ContactPage = lazy(() =>
   import('./pages/ContactPage').then((m) => ({ default: m.ContactPage }))
 );
+const DownloadPage = lazy(() =>
+  import('./pages/DownloadPage').then((m) => ({ default: m.DownloadPage }))
+);
 
 const ROUTE_TITLES: Record<AppRoute, string> = {
   '/': 'SYNORACLE — Unified Cloud Operations & Subscriptions',
@@ -41,6 +44,7 @@ const ROUTE_TITLES: Record<AppRoute, string> = {
   '/solutions': 'Products & Solutions — SYNORACLE',
   '/features': 'Platform Features — SYNORACLE',
   '/pricing': 'Subscription & Pricing Plans — SYNORACLE',
+  '/download': 'Download Synoracle POS — SYNORACLE',
   '/faq': 'Frequently Asked Questions — SYNORACLE',
   '/contact': 'Contact Sales — SYNORACLE',
 };
@@ -120,6 +124,8 @@ function AppContent() {
                       onContactSales={() => navigate('/contact')}
                     />
                   )}
+
+                  {currentPath === '/download' && <DownloadPage onNavigate={navigate} />}
 
                   {currentPath === '/faq' && <FaqPage onNavigate={navigate} />}
 

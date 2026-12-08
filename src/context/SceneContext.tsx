@@ -86,6 +86,19 @@ export function getScenePresetForRoute(route: AppRoute): ScenePresetConfig {
         cameraTargetY: 0.22,
         cameraDistance: 8.3,
       };
+    case '/download':
+      return {
+        route: '/download',
+        label: 'Distribution Node',
+        coreColor: '#27196f',
+        accentColor: '#8b5cf6',
+        emissiveColor: '#4f46e5',
+        rotationSpeed: 0.24,
+        morphSpread: 0.98,
+        cameraTargetX: 2.32,
+        cameraTargetY: 0.22,
+        cameraDistance: 8.25,
+      };
     case '/faq':
       return {
         route: '/faq',

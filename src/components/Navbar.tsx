@@ -15,6 +15,7 @@ const NAV_LINKS: Array<{ label: string; path: AppRoute }> = [
   { label: 'Solutions', path: '/solutions' },
   { label: 'Features', path: '/features' },
   { label: 'Pricing', path: '/pricing' },
+  { label: 'Download', path: '/download' },
   { label: 'FAQ', path: '/faq' },
 ];
 
@@ -46,7 +47,7 @@ export function Navbar({ currentPath, onNavigate }: NavbarProps) {
         {/* Zone 2: Desktop Multi-page Navigation Links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium"
+          className="hidden lg:flex items-center gap-4 xl:gap-7 text-sm font-medium"
         >
           {NAV_LINKS.map((item) => {
             const isActive = currentPath === item.path;

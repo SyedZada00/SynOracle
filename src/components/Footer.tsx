@@ -18,6 +18,7 @@ const FOOTER_COLUMNS: Array<{
       { label: 'Home', path: '/' },
       { label: 'Features', path: '/features' },
       { label: 'Pricing', path: '/pricing' },
+      { label: 'Download', path: '/download' },
     ],
   },
   {

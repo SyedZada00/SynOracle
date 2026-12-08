@@ -1,0 +1,6 @@
+{
+  "name": "SYNORACLE Subscription & Pricing",
+  "description": "Subscription plans, feature comparison, and customer billing portal for Synoracle Technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
